@@ -182,7 +182,6 @@
     .ref1-v { position: absolute; left: 50%; top: 10%; bottom: 10%; width: 1.5px; background: rgba(148, 163, 184, 0.85); transform: translateX(-50%); }
     .ref1-h { position: absolute; top: 50%; left: 4%; right: 4%; height: 1.5px; background: rgba(148, 163, 184, 0.85); transform: translateY(-50%); }
 
-    /* সিন-১: উপরের বাম পাশে "কোটবাড়ী,কুমিল্লা" — 25% ছোট, এক লাইনে, সাদা কালিতে */
     .ref1-stillness {
       position: absolute;
       right: calc(50% + 10px);
@@ -196,7 +195,6 @@
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
     }
 
-    /* ডানপাশের উপরে ও বামপাশের নিচের ইংরেজি লেখা 25% বড় */
     .ref1-sub-top {
       position: absolute;
       left: calc(50% + 10px);
@@ -248,7 +246,6 @@
     .cp-bl { left: 19%; bottom: 26%; transform: translate(-50%, 50%); }
     .cp-br { right: 19%; bottom: 26%; transform: translate(50%, 50%); }
 
-    /* সিন-১: "রাজা ভবদেব" — কোনো হাইলাইট/ব্যাকগ্রাউন্ড ছাড়া, শুধু শেষ শব্দ হলুদ ফন্ট কালারে */
     .ref2-text-wild {
       position: absolute;
       right: 6%;
@@ -263,9 +260,7 @@
       transform-origin: bottom right;
       white-space: nowrap;
     }
-    .ref2-text-wild .yellow-font-word {
-      color: #facc15;
-    }
+    .ref2-text-wild .yellow-font-word { color: #facc15; }
 
     .ref2-frame-wrap.shrink-hold .ref2-text-wild { transform: scale(2); }
     .ref2-frame-wrap.shrink-smooth .ref2-text-wild { animation: ref2TextCounterScale 2s ease-in-out forwards; }
@@ -286,30 +281,15 @@
     .equal-grid-card.burst-zoom .equal-card-media img { transform: scale(1); }
     .equal-card-tag { position: absolute; bottom: 6px; left: 6px; z-index: 8; padding: 2px 7px; border-radius: 4px; background: rgba(7, 10, 18, 0.85); border: 1px solid rgba(250, 204, 21, 0.65); color: #facc15; font-family: 'Oswald', sans-serif; font-size: 10px; letter-spacing: 0.8px; }
 
-    /* সিন-২: ব্যাকগ্রাউন্ড ছাড়া সাদা ক্যাপশন — হলুদ ডটের উপরে */
     .scene2-caption-top-right-dot {
-      position: absolute;
-      right: 0;
-      bottom: calc(100% + 8px);
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      z-index: 15;
+      position: absolute; right: 0; bottom: calc(100% + 8px);
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); z-index: 15;
     }
     .scene2-caption-top-left-dot {
-      position: absolute;
-      left: 0;
-      bottom: calc(100% + 8px);
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      z-index: 15;
+      position: absolute; left: 0; bottom: calc(100% + 8px);
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); z-index: 15;
     }
 
     /* কমন ড্যাশড গ্রিড স্টাইল (সিন-৩, সিন-৪ ও সিন-৫) */
@@ -327,25 +307,12 @@
     .ae-handle.bl { left: -5.5px; bottom: -5.5px; }
     .ae-handle.br { right: -5.5px; bottom: -5.5px; }
 
-    /* সিন-৩, সিন-৪ ও সিন-৫-এর ইজি-ইজি স্মুথ শ্রিঙ্ক + হোল্ড */
-    .scene-shrink-wrap {
-      position: absolute;
-      inset: 0;
-      transform-origin: center center;
-      transform: scale(1);
-    }
-    .ae-grid-stage.shrink-smooth .scene-shrink-wrap {
-      animation: sceneEaseShrink 1.6s ease-in-out forwards;
-    }
-    @keyframes sceneEaseShrink {
-      0%   { transform: scale(1); }
-      100% { transform: scale(0.72); }
-    }
-    .ae-grid-stage.shrink-hold .scene-shrink-wrap {
-      transform: scale(0.72);
-    }
+    .scene-shrink-wrap { position: absolute; inset: 0; transform-origin: center center; transform: scale(1); }
+    .ae-grid-stage.shrink-smooth .scene-shrink-wrap { animation: sceneEaseShrink 1.6s ease-in-out forwards; }
+    @keyframes sceneEaseShrink { 0% { transform: scale(1); } 100% { transform: scale(0.72); } }
+    .ae-grid-stage.shrink-hold .scene-shrink-wrap { transform: scale(0.72); }
 
-    /* সিন-৩: লকড ড্যাশড গ্রিড পুল */
+    /* সিন-৩ */
     .scene3-mask-box {
       position: absolute; left: 16%; top: 35%; width: 0%; height: 0%;
       border: 1.875px dashed #94a3b8; background: rgba(148, 163, 184, 0.10);
@@ -357,53 +324,26 @@
     #scene3Stage.shrink-smooth .scene3-mask-box,
     #scene3Stage.shrink-hold .scene3-mask-box { width: 68%; height: 30%; }
 
-    /* সিন-৩ ক্যাপশন: বাম পাশে "কোটবাড়ী,কুমিল্লা" ও ডান পাশে ডান কোণে "শালবন বিহার" — সাদা কালিতে ব্যাকগ্রাউন্ড ছাড়া */
     .scene3-label-left-to-right {
-      position: absolute;
-      left: 16%;
-      top: calc(35% - 28px);
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      opacity: 0;
-      transform: translateX(-24px);
+      position: absolute; left: 16%; top: calc(35% - 28px);
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); opacity: 0; transform: translateX(-24px);
     }
     .scene3-label-right-to-left {
-      position: absolute;
-      right: 16%;
-      top: calc(35% - 28px);
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      opacity: 0;
-      transform: translateX(24px);
+      position: absolute; right: 16%; top: calc(35% - 28px);
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); opacity: 0; transform: translateX(24px);
     }
     #scene3Stage.pull-2s .scene3-label-left-to-right,
     #scene3Stage.pull-done .scene3-label-left-to-right,
     #scene3Stage.shrink-smooth .scene3-label-left-to-right,
-    #scene3Stage.shrink-hold .scene3-label-left-to-right {
-      animation: slideLeftToRight 1.2s ease-in-out forwards;
-    }
-    @keyframes slideLeftToRight {
-      0% { opacity: 0; transform: translateX(-24px); }
-      100% { opacity: 1; transform: translateX(0); }
-    }
+    #scene3Stage.shrink-hold .scene3-label-left-to-right { animation: slideLeftToRight 1.2s ease-in-out forwards; }
+    @keyframes slideLeftToRight { 0% { opacity: 0; transform: translateX(-24px); } 100% { opacity: 1; transform: translateX(0); } }
     #scene3Stage.pull-2s .scene3-label-right-to-left,
     #scene3Stage.pull-done .scene3-label-right-to-left,
     #scene3Stage.shrink-smooth .scene3-label-right-to-left,
-    #scene3Stage.shrink-hold .scene3-label-right-to-left {
-      animation: slideRightToLeft 1.2s ease-in-out forwards;
-    }
-    @keyframes slideRightToLeft {
-      0% { opacity: 0; transform: translateX(24px); }
-      100% { opacity: 1; transform: translateX(0); }
-    }
+    #scene3Stage.shrink-hold .scene3-label-right-to-left { animation: slideRightToLeft 1.2s ease-in-out forwards; }
+    @keyframes slideRightToLeft { 0% { opacity: 0; transform: translateX(24px); } 100% { opacity: 1; transform: translateX(0); } }
 
     .dup-inner-clip {
       position: absolute; inset: 0; overflow: hidden;
@@ -417,7 +357,7 @@
     }
     .dup-locked-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    /* সিন-৪: সিন-৩-এর মতো একই অ্যানিমেশনে টেনে বড় হয়ে পজিশনে আসা */
+    /* সিন-৪ */
     .scene4-mask-box {
       position: absolute; left: 16%; top: 35%; width: 0%; height: 0%;
       border: 1.875px dashed #facc15; background: rgba(250, 204, 21, 0.06);
@@ -428,33 +368,39 @@
     #scene4Stage.shrink-smooth .scene4-mask-box,
     #scene4Stage.shrink-hold .scene4-mask-box { width: 68%; height: 30%; }
 
-    /* সিন-৪ ও সিন-৫: কোনো ব্যাকগ্রাউন্ড ছাড়া সাদা কালিতে বাম ও ডান কোণের লেখা */
     .card-top-label-left {
-      position: absolute;
-      top: -26px;
-      left: 0;
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      z-index: 15;
+      position: absolute; top: -26px; left: 0;
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); z-index: 15;
     }
     .card-top-label-right {
-      position: absolute;
-      top: -26px;
-      right: 0;
-      color: #ffffff;
-      font-family: 'Baloo Da 2', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      white-space: nowrap;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
-      z-index: 15;
+      position: absolute; top: -26px; right: 0;
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9); z-index: 15;
     }
 
-    /* সিন-৫: সিন-৪-এর ডুপলিকেট কপি */
+    /* সিন-৫ ডান কোণের লেখা: হালকা বাম সুইফট -> ডানে ফিরে এসে "রাজাভবদেব" */
+    .scene5-right-label-wrap {
+      position: absolute; top: -26px; right: 0;
+      height: 22px; overflow: hidden; z-index: 15;
+      display: flex; align-items: center; justify-content: flex-end;
+    }
+    .scene5-right-text {
+      color: #ffffff; font-family: 'Baloo Da 2', sans-serif; font-size: 16px; font-weight: 700;
+      white-space: nowrap; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+      transform: translateX(0); opacity: 1;
+    }
+    #scene5Stage.right-label-swift .scene5-right-text {
+      animation: rightLabelSwiftSwap1s 1s ease-in-out forwards;
+    }
+    @keyframes rightLabelSwiftSwap1s {
+      0%   { transform: translateX(0); opacity: 1; }
+      45%  { transform: translateX(-28px); opacity: 0; }
+      55%  { transform: translateX(-28px); opacity: 0; }
+      100% { transform: translateX(0); opacity: 1; }
+    }
+
+    /* সিন-৫ */
     .scene5-mask-box {
       position: absolute; left: 16%; top: 35%; width: 0%; height: 0%;
       border: 1.875px dashed #facc15; background: rgba(148, 163, 184, 0.12);
@@ -632,7 +578,9 @@
         <div class="ae-guide-v left"></div><div class="ae-guide-v right"></div>
         <div id="scene5MaskBox" class="scene5-mask-box">
           <div class="card-top-label-left">রানী ময়নামতি</div>
-          <div class="card-top-label-right">রত্মারানী</div>
+          <div class="scene5-right-label-wrap">
+            <span id="scene5RightText" class="scene5-right-text">রত্মারানী</span>
+          </div>
           <div class="dup-inner-clip">
             <div class="dup-locked-card"><img src="woman.png" alt="woman" /></div>
             <div class="dup-locked-card"><img src="lady.png" alt="lady" /></div>
@@ -787,6 +735,7 @@
     const scene3Stage = document.getElementById('scene3Stage');
     const scene4Stage = document.getElementById('scene4Stage');
     const scene5Stage = document.getElementById('scene5Stage');
+    const scene5RightText = document.getElementById('scene5RightText');
 
     const statusIndicator = document.getElementById('statusIndicator');
     const statusText = document.getElementById('statusText');
@@ -820,7 +769,8 @@
       cardRightWoman.classList.remove('pop-in', 'burst-zoom');
       scene3Stage.classList.remove('active', 'pull-2s', 'pull-done', 'shrink-smooth', 'shrink-hold');
       scene4Stage.classList.remove('active', 'pull-2s', 'pull-done', 'shrink-smooth', 'shrink-hold');
-      scene5Stage.classList.remove('active', 'pull-pair-2s', 'pair-ready', 'manik-pull', 'manik-done', 'shrink-smooth', 'shrink-hold');
+      scene5Stage.classList.remove('active', 'pull-pair-2s', 'pair-ready', 'manik-pull', 'manik-done', 'right-label-swift', 'shrink-smooth', 'shrink-hold');
+      scene5RightText.textContent = 'রত্মারানী';
     }
 
     function triggerLiftAndEqualThreeGrid() {
@@ -1028,34 +978,44 @@
         if (s5Elapsed < 2000) {
           if (!scene5PairStarted) {
             scene5PairStarted = true;
-            scene5Stage.classList.remove('pair-ready', 'manik-pull', 'manik-done', 'shrink-smooth', 'shrink-hold');
+            scene5Stage.classList.remove('pair-ready', 'manik-pull', 'manik-done', 'right-label-swift', 'shrink-smooth', 'shrink-hold');
+            scene5RightText.textContent = 'রত্মারানী';
             void scene5Stage.offsetWidth;
             scene5Stage.classList.add('pull-pair-2s');
           }
           statusText.textContent = 'সিন-৫: woman + lady পুল';
         } else if (s5Elapsed < 7000) {
-          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'manik-done', 'shrink-smooth', 'shrink-hold');
+          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'manik-done', 'right-label-swift', 'shrink-smooth', 'shrink-hold');
           scene5Stage.classList.add('pair-ready');
+          scene5RightText.textContent = 'রত্মারানী';
           statusText.textContent = 'সিন-৫: স্থায়ী (2–7s)';
         } else if (s5Elapsed < 8000) {
           if (!scene5ManikStarted) {
             scene5ManikStarted = true;
-            scene5Stage.classList.remove('manik-done');
+            scene5Stage.classList.remove('manik-done', 'right-label-swift');
+            scene5RightText.textContent = 'রত্মারানী';
             void scene5Stage.offsetWidth;
-            scene5Stage.classList.add('manik-pull');
+            scene5Stage.classList.add('manik-pull', 'right-label-swift');
           }
-          statusText.textContent = 'সিন-৫: manik01 পুল (1s)';
+          // 7.5s (500ms) এ টেক্সট বদলে "রাজাভবদেব" হয়ে ডানে ফিরে আসে
+          if (s5Elapsed >= 7500 && scene5RightText.textContent !== 'রাজাভবদেব') {
+            scene5RightText.textContent = 'রাজাভবদেব';
+          }
+          statusText.textContent = 'সিন-৫: manik01 পুল + রাজাভবদেব (1s)';
         } else if (s5Elapsed < 12600) {
-          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'shrink-smooth', 'shrink-hold');
+          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'right-label-swift', 'shrink-smooth', 'shrink-hold');
           scene5Stage.classList.add('pair-ready', 'manik-done');
+          scene5RightText.textContent = 'রাজাভবদেব';
           statusText.textContent = 'সিন-৫: হোল্ড';
         } else if (s5Elapsed < 14200) {
-          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'shrink-hold');
+          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'right-label-swift', 'shrink-hold');
           scene5Stage.classList.add('pair-ready', 'manik-done', 'shrink-smooth');
+          scene5RightText.textContent = 'রাজাভবদেব';
           statusText.textContent = 'সিন-৫: স্মুথ শ্রিঙ্ক';
         } else {
-          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'shrink-smooth');
+          scene5Stage.classList.remove('pull-pair-2s', 'manik-pull', 'right-label-swift', 'shrink-smooth');
           scene5Stage.classList.add('pair-ready', 'manik-done', 'shrink-hold');
+          scene5RightText.textContent = 'রাজাভবদেব';
           statusText.textContent = elapsed >= T_SCENE5_END ? 'ট্রানজিশন ৫ (সমাপ্ত)' : 'সিন-৫: শ্রিঙ্ক হোল্ড';
         }
       }
